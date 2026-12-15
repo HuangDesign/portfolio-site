@@ -10,7 +10,7 @@
   <meta property="og:description" content="从「文档生成」到「工作入口」：职责、角色权责、五个策略判断、五个设计方案与复盘。">
   <meta property="og:type" content="article">
   <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/case.css">
+  <link rel="stylesheet" href="../css/case-v2.css">
   <!-- 场景梳理内联样式：避免 case.css 缓存导致卡片失去样式 -->
   <style>
   body.case-page .sc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:0;}
@@ -48,12 +48,12 @@
       <nav>
                 <ul class="nav-links">
           <li><a href="../index.html">首页</a></li>
-          <li><a href="index.html">AI办公</a></li>
+          <li><a href="index.html">Answer 2.0 AI办公</a></li>
           <li><a href="../design-system/index.html">Agent 设计规范</a></li>
-          <li><a href="../project-answer/index.html">AI助手</a></li>
+          <li><a href="../project-answer/index.html">解决方案AI助手</a></li>
           <li><a href="../project-talent/index.html">华为实训云平台</a></li>
           <li><a href="../project-alarm/index.html">实时报警系统</a></li>
-          <li><a href="../about-method/index.html">个人影响力</a></li>
+          <li><a href="../about-method/index.html">设计影响力</a></li>
         </ul>
       </nav>
     </div>
@@ -66,22 +66,16 @@
     <!-- ================= HERO ================= -->
     <section class="project-hero">
       <div class="container">
-        <div class="crumb">CASE 01 · AI办公</div>
+        <div class="crumb">CASE 01 · Answer 2.0 AI办公</div>
         <h1><span class="h1-pre">企业级 Agent 工作伙伴</span><em>华为 Answer 2.0 AI 办公</em></h1>
-        <p class="hero-sub">从「文档生成」到「工作入口」｜产品与设计复盘</p>
-        <p class="lead"><span class="ln">Answer 2.0 是华为内部使用的企业级 Agent 工作伙伴：把材料检索、方案生成、合规校验与结果归档收进同一个入口，试点覆盖 5 个团队、近 1000 人。</span></p>
-
-        <div class="hero-actions">
-          <a class="btn-pill btn-pill--primary" href="#s12">看方案 ↓</a>
-          <a class="btn-pill" href="#s21">看成果 ↓</a>
-          <a class="btn-pill" href="#r03">看目标与策略 ↓</a>
-        </div>
+        <p class="hero-sub">企业级 Agent 工作伙伴：从「会回答」到「能完成」</p>
+        <p class="lead">Answer 2.0 面向企业内部的知识型工作，把分散的系统、资料与流程收进同一个入口，让 AI 参与从理解任务到交付结果的完整链路。</p>
 
         <div class="hero-highlights">
-          <div class="hl-card"><b>近 1000 <small>人</small></b><span>覆盖用户</span></div>
-          <div class="hl-card"><b>4.2</b><span>试点团队满意度</span></div>
-          <div class="hl-card"><b>1 <small>套</small></b><span>Agent 设计体系 · 45 个组件</span></div>
-          <div class="hl-card"><b>3→1</b><span>入口收敛 · 只留一个工作入口</span></div>
+          <div class="hl-card"><span class="hl-ico"><img src="../assets/product/answer-work/icons/entry-v2.png" alt="" width="101" height="101"></span><span class="hl-txt"><span>入口收敛 · 只留一个工作入口</span><b>3→1</b></span></div>
+          <div class="hl-card"><span class="hl-ico"><img src="../assets/product/answer-work/icons/components-v2.png" alt="" width="101" height="101"></span><span class="hl-txt"><span>Agent 设计体系 · 45 个组件</span><b>1 <small>套</small></b></span></div>
+          <div class="hl-card"><span class="hl-ico"><img src="../assets/product/answer-work/icons/cover-users-v2.png" alt="" width="101" height="101"></span><span class="hl-txt"><span>覆盖用户</span><b>近 1000 <small>人</small></b></span></div>
+          <div class="hl-card"><span class="hl-ico"><img src="../assets/product/answer-work/icons/satisfaction-v2.png" alt="" width="101" height="101"></span><span class="hl-txt"><span>试点团队满意度</span><b>4.2</b></span></div>
         </div>
       </div>
     </section>
@@ -103,17 +97,12 @@
     <!-- ================= 01 起点与机会 ================= -->
     <section class="chap" id="pro-intro">
       <div class="container">
-        <div class="chap-mod">// 产品介绍</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="PRODUCT INTRO"><span class="t-blue">产品</span>介绍</h2>
-        <div class="pro-pos">
-          <div class="pp-row"><span class="pp-k">产品定位</span><p>面向企业内部的 AI 办公工作台。不只是一个「会聊天的机器人」，而是能串联跨系统任务的「超级入口」。</p></div>
-          <div class="pp-row"><span class="pp-k">核心价值</span><p>让员工免于在多个系统间复制粘贴，少花时间找资料；同时确保 AI 生成的内容安全、合规、可溯源。</p></div>
-        </div>
-        </div>
+<h2 class="sec-title" data-en="PRODUCT INTRO"><span class="t-blue">产品</span>介绍<div class="chap-mod"><span class="slash">//</span> 产品介绍</div></h2>
+        <p class="sec-lead">面向企业内部的 AI 办公工作台——不只是一个「会聊天的机器人」，而是能串联跨系统任务的「超级入口」；让员工免于在多个系统间复制粘贴、少花时间找资料，同时确保 AI 生成的内容安全、合规、可溯源。</p></div>
         <div class="chap-body">
         <figure class="case-fig illu-fig">
-          <img src="../assets/product/answer-work/product-intro.svg" alt="产品介绍：一句话派活、一站式解决；面向高频处理复杂文档的业务团队；双端协同的办公形态" width="1646" height="630" loading="lazy" decoding="async">
+          <img src="../assets/product/answer-work/product-intro-v3.svg" alt="产品介绍：一句话派活、一站式解决；面向高频处理复杂文档的业务团队；双端协同的办公形态" width="1772" height="630" loading="lazy" decoding="async">
         </figure>
         </div>
       </div>
@@ -121,11 +110,9 @@
 
     <section class="chap" id="s01">
       <div class="container">
-        <div class="chap-mod">// 职责边界</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="RESPONSIBILITY"><span class="t-blue">职责</span>边界</h2>
-        <p class="sec-lead">体验设计由我主导；需求定义与 Agent 评测为协作面，范围与优先级由 PM 决策。</p>
-        </div>
+<h2 class="sec-title" data-en="RESPONSIBILITY"><span class="t-blue">职责</span>边界<div class="chap-mod"><span class="slash">//</span> 职责边界</div></h2>
+        <p class="sec-lead">体验设计由我主导；需求定义与 Agent 评测为协作面，范围与优先级由 PM 决策。</p></div>
         <div class="chap-body">
         <figure class="case-fig duty-fig">
           <img src="../assets/product/answer-work/duty-boundary.svg" alt="项目职责：场景筛选与能力边界、把 Agent 能力转译为可委托可理解的协作规则、判定标准与评测验收" width="1920" height="837" decoding="async">
@@ -135,11 +122,9 @@
 
     <section class="chap" id="scenario">
       <div class="container">
-        <div class="chap-mod">// 场景梳理</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="SCENARIO WALKTHROUGH"><span class="t-blue">场景</span>梳理</h2>
-        <p class="sec-lead">方案工程师的一天：从 09:00 打开电脑，到 17:20 沉淀技能，一件事在 6 个场景里走完。</p>
-        </div>
+<h2 class="sec-title" data-en="SCENARIO WALKTHROUGH"><span class="t-blue">场景</span>梳理<div class="chap-mod"><span class="slash">//</span> 场景梳理</div></h2>
+        <p class="sec-lead">方案工程师的一天：从 09:00 打开电脑，到 17:20 沉淀技能，一件事在 6 个场景里走完。</p></div>
         <div class="chap-body">
         <div class="ev-meta">
           <span><b>角色</b>李工，解决方案工程师，一周内需求变了 3 次</span>
@@ -236,11 +221,9 @@
 
     <section class="chap" id="s04">
       <div class="container">
-        <div class="chap-mod">// 项目挑战</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="USER PAIN POINTS"><span class="t-blue">用户</span>痛点</h2>
-        <p class="sec-lead">AI 在执行复杂办公任务时，用户的负面体验往往并非源于「模型不够聪明」，而是由于交互机制的缺失导致的四大痛点。</p>
-        </div>
+<h2 class="sec-title" data-en="USER PAIN POINTS"><span class="t-blue">用户</span>痛点<div class="chap-mod"><span class="slash">//</span> 项目挑战</div></h2>
+        <p class="sec-lead">AI 在执行复杂办公任务时，用户的负面体验往往并非源于「模型不够聪明」，而是由于交互机制的缺失导致的四大痛点。</p></div>
         <div class="chap-body">
         <figure class="case-fig illu-fig">
           <img src="../assets/product/answer-work/pain-points-v2.svg" alt="用户痛点：单点提效、知识不回流、校验在流程外、结果没有验证" width="1920" height="686" loading="lazy" decoding="async">
@@ -250,11 +233,9 @@
 
     <section class="chap" id="s04-challenge">
       <div class="container">
-        <div class="chap-mod">// 项目挑战</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="PROJECT CHALLENGE"><span class="t-blue">项目</span>挑战</h2>
-        <p class="sec-lead">AI 的概率性、企业合规的刚性、用户对「交出去」的谨慎，叠加在同一条工作流上。</p>
-        </div>
+<h2 class="sec-title" data-en="PROJECT CHALLENGE"><span class="t-blue">项目</span>挑战<div class="chap-mod"><span class="slash">//</span> 项目挑战</div></h2>
+        <p class="sec-lead">AI 的概率性、企业合规的刚性、用户对「交出去」的谨慎，叠加在同一条工作流上。</p></div>
         <div class="chap-body">
         <figure class="case-fig illu-fig">
           <img src="../assets/product/answer-work/project-challenge.svg" alt="项目挑战：不确定性、交接损耗、信任成本" width="1465" height="542" loading="lazy" decoding="async">
@@ -270,11 +251,9 @@
 
     <section class="chap" id="r03-strategy">
       <div class="container">
-        <div class="chap-mod">// 设计策略</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="DESIGN STRATEGY"><span class="t-blue">设计</span>策略</h2>
-        <p class="sec-lead">基于上述痛点，体验设计的核心任务是从「画界面」转向「定义人机协作规则」，通过四大策略实现闭环。</p>
-        </div>
+<h2 class="sec-title" data-en="DESIGN STRATEGY"><span class="t-blue">设计</span>策略<div class="chap-mod"><span class="slash">//</span> 设计策略</div></h2>
+        <p class="sec-lead">基于上述痛点，体验设计的核心任务是从「画界面」转向「定义人机协作规则」，通过四大策略实现闭环。</p></div>
         <div class="chap-body">
         <figure class="case-fig illu-fig">
           <img src="../assets/product/answer-work/design-strategy-v3.svg" alt="设计策略：四大策略，从画界面向定义人机协作规则" width="1801" height="764" loading="lazy" decoding="async">
@@ -284,134 +263,78 @@
 
     <section class="chap" id="ds-input">
       <div class="container">
-        <div class="chap-mod">// 解决方案</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="SOLUTION · LAYOUT"><span class="t-blue">解决方案</span> 01</h2>
-        <p class="sec-lead">长链路、多状态的 Agent 产品，底层信息架构与空间布局是所有交互发生的前提：它决定用户看哪里、任务怎么推进、多任务之间怎么切换。</p>
-        </div>
+<h2 class="sec-title" data-en="SOLUTION · IMMERSIVE SPLIT"><span class="t-blue">沉浸式分</span>屏协作空间<div class="chap-mod"><span class="slash">//</span> 解决方案 01</div></h2>
+        <p class="sec-lead">Agent 办公需要一块能同时容纳多条任务线的「桌面」。传统 Chat 只有一条对话流，多任务只能排队；我们用解耦的布局，让每条任务都有独立的运转空间。</p></div>
         <div class="chap-body">
-        <div class="sol-chip">对应策略 · 基础容器（承载后续所有交互策略）</div><figure class="case-fig sol-ph"><div class="ph-box"><span>界面占位</span><b>Web 端全景布局图：三栏结构、焦点与多线并行</b></div></figure><div class="plan-index"><div class="pi-row"><span class="pi-n">01</span><b>三栏自适应</b><span>左：会话与任务历史；中：主对话流与输入区；右：任务执行面板 / 产物预览</span><i>空间组织</i></div><div class="pi-row"><span class="pi-n">02</span><b>空间解耦</b><span>「对话」与「任务执行」分开：中间负责意图沟通，右栏承载长任务状态与复杂文档</span><i>多线并行</i></div><div class="pi-row"><span class="pi-n">03</span><b>视觉焦点引导</b><span>输入框常在视觉中心；长任务启动时右栏自动展开，注意力从「聊天」滑向「监控」</span><i>焦点过渡</i></div></div><div class="sol-guard">
-          <div><b>兜底</b><p>分辨率不足（轻量办公本）时，右侧面板折叠为抽屉，保证主对话流空间完整。</p></div>
-          <div><b>连锁</b><p>布局不合理时，系统日志会淹没对话流；独立右栏让过程外显不打断新的提问。</p></div>
-        </div>
+        <figure class="sol-board">
+          <img src="../assets/product/answer-work/solution-01-v5.svg" alt="沉浸式分屏协作空间：三栏解耦、焦点引导与多线并行" width="1580" height="7638" loading="lazy" decoding="async">
+        </figure>
         </div>
       </div>
     </section>
 
     <section class="chap" id="ds-intent">
       <div class="container">
-        <div class="chap-mod">// 解决方案</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="SOLUTION · INPUT"><span class="t-blue">解决方案</span> 02</h2>
-        <p class="sec-lead">把文件、知识源、技能从「场景选项」降成「输入信号」，用户不必先做选择题。</p>
-        </div>
+<h2 class="sec-title" data-en="SOLUTION · UNIFIED INPUT"><span class="t-blue">统一输入</span>与上下文装配<div class="chap-mod"><span class="slash">//</span> 解决方案 02</div></h2>
+        <p class="sec-lead">复杂任务真正的门槛不在能力，而在入口：选哪个功能、带哪些资料、从哪一步开始。这一层把三者收敛为一句自然语言输入。</p></div>
         <div class="chap-body">
-        <div class="sol-chip">对应策略 · 自然语言委托与上下文装配</div><figure class="case-fig">
-          <img src="../assets/product/answer-work/09-input.webp" alt="一个输入框：用 / 唤起文件、知识源、技能" loading="lazy" decoding="async" width="1800" height="1125" data-zoom>
-          <figcaption>输入：一个框承载全部信号</figcaption>
-        </figure><div class="plan-index"><div class="pi-row"><span class="pi-n">01</span><b>`/` 唤起面板</b><span>输入 / 唤起浮层，文件、知识源、技能统一成信号，不要求先选场景</span><i>降维输入</i></div><div class="pi-row"><span class="pi-n">02</span><b>上下文 Chip</b><span>自动挂载「会议纪要-XXX」「方案 V1」，支持一键取消挂载</span><i>可纠偏</i></div><div class="pi-row"><span class="pi-n">03</span><b>意图路由反馈</b><span>轻提示「已自动分派至知识中心」，不暴露底层 Agent 调度</span><i>去黑盒</i></div></div><div class="sol-guard">
-          <div><b>兜底</b><p>识别错意图时，发送前修改上方 Chip 即可纠偏，不必重来一遍。</p></div>
-          <div><b>连锁</b><p>上下文装配越准，后续执行越稳；前置条件错了，长任务就要整段重写。</p></div>
-        </div>
+        <figure class="sol-board">
+          <img src="../assets/product/answer-work/solution-02-v5.svg" alt="方案 02：统一输入与上下文装配" width="1580" height="8087" loading="lazy" decoding="async">
+        </figure>
         </div>
       </div>
     </section>
 
     <section class="chap" id="exec-glass">
       <div class="container">
-        <div class="chap-mod">// 解决方案</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="SOLUTION · STATE"><span class="t-blue">解决方案</span> 03</h2>
-        <p class="sec-lead">长任务是信任最容易断的地方：用户不知道它在干什么、卡在哪、能不能接管。这一章把任务面板拆开看。</p>
-        </div>
+<h2 class="sec-title" data-en="SOLUTION · STATE MACHINE"><span class="t-blue">状态外显</span>与异常兜底机制<div class="chap-mod"><span class="slash">//</span> 解决方案 03</div></h2>
+        <p class="sec-lead">Agent 的 ReAct 循环（思考—行动—观察）对用户是黑盒。我们把它翻译成看得见的步骤：长任务里始终知道「它在做什么、做到哪、接下来要问我什么」。</p></div>
         <div class="chap-body">
-        <div class="sol-chip">对应策略 · 状态外显与异常兜底机制｜高光展示</div><figure class="case-fig">
-          <img src="../assets/product/answer-work/05-process.webp" alt="右侧任务执行面板的玻璃盒状态" loading="lazy" decoding="async" width="1800" height="1125" data-zoom>
-          <figcaption>任务面板：步骤、状态与过程外显</figcaption>
-        </figure><figure class="case-fig sol-ph"><div class="ph-box"><span>界面占位</span><b>异常状态：权限不足的阻断卡片与「就地授权 / 跳过」</b></div></figure><div class="plan-index"><div class="pi-row"><span class="pi-n">01</span><b>任务步骤条</b><span>1 读取文档（已完成）→ 2 检索指标（进行中）→ 3 生成大纲（待执行），顶部带耗时预估</span><i>进度可见</i></div><div class="pi-row"><span class="pi-n">02</span><b>ReAct 动作外显</b><span>「正在分析 GitLab 代码…」把技术动作翻译成用户看得懂的话</span><i>去黑盒</i></div><div class="pi-row"><span class="pi-n">03</span><b>干预入口</b><span>面板常驻「暂停」「修改目标」，随时接管</span><i>可控制</i></div></div><div class="sol-guard">
-          <div><b>兜底</b><p>权限不足时给阻断卡：就地申请授权，或跳过该文件继续。</p></div>
-          <div><b>连锁</b><p>跳过授权后，后续方案自动标注「该结论缺失 XX 研发文档依据」，把后果说清楚。</p></div>
-        </div>
+        <figure class="sol-board">
+          <img src="../assets/product/answer-work/solution-03-v5.svg" alt="方案 03：任务执行面板与状态机" width="1580" height="5372" loading="lazy" decoding="async">
+        </figure>
         </div>
       </div>
     </section>
 
     <section class="chap" id="ds-output">
       <div class="container">
-        <div class="chap-mod">// 解决方案</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="SOLUTION · TRUST"><span class="t-blue">解决方案</span> 04</h2>
-        <p class="sec-lead">每条数据可溯源、冲突处有提示、关键动作交还给人——判断权不交给 AI。</p>
-        </div>
+<h2 class="sec-title" data-en="SOLUTION · CITATION & HITL"><span class="t-blue">溯源校验</span>与 Human-in-the-Loop<div class="chap-mod"><span class="slash">//</span> 解决方案 04</div></h2>
+        <p class="sec-lead">企业场景里，AI 的可信度不是「准不准」，而是「能不能被核实」。以引用溯源把结论还原为可查的证据，让每一次采用都经过人，而不是绕过人。</p></div>
         <div class="chap-body">
-        <div class="sol-chip">对应策略 · 溯源校验与 Human-in-the-Loop</div><figure class="case-fig">
-          <img src="../assets/product/answer-work/01-knowledge.webp" alt="关键结论带引用角注，可回到原文" loading="lazy" decoding="async" width="1800" height="1125" data-zoom>
-          <figcaption>输出：引用角注与来源展开</figcaption>
-        </figure><div class="plan-index"><div class="pi-row"><span class="pi-n">01</span><b>引用角注</b><span>结论旁上标 [1]，点击右侧呼出溯源卡片，回到原文片段</span><i>可追溯</i></div><div class="pi-row"><span class="pi-n">02</span><b>冲突高亮</b><span>引用旧版数据时橙色底纹提示「与最新会议结论冲突，请核对」</span><i>防误用</i></div><div class="pi-row"><span class="pi-n">03</span><b>HITL 确认</b><span>点「同步到待办」弹确认卡写明影响范围，需手动确认</span><i>责任边界</i></div></div><div class="sol-guard">
-          <div><b>兜底</b><p>低置信度或零来源内容用灰字，悬浮提示「需人工核实」。</p></div>
-          <div><b>连锁</b><p>省略确认点容易误派任务、触发合规事故；强制确认把责任划在人机交接处。</p></div>
-        </div>
+        <figure class="sol-board">
+          <img src="../assets/product/answer-work/solution-04-v5.svg" alt="方案 04：结果溯源与人工确认" width="1580" height="7256" loading="lazy" decoding="async">
+        </figure>
         </div>
       </div>
     </section>
 
     <section class="chap" id="ds-deliver">
       <div class="container">
-        <div class="chap-mod">// 解决方案</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="SOLUTION · LOOP"><span class="t-blue">解决方案</span> 05</h2>
-        <p class="sec-lead">交付不是终点：产物归档、反馈结构化、经验沉淀成技能，下一次更快。</p>
-        </div>
+<h2 class="sec-title" data-en="SOLUTION · ASSETIZATION"><span class="t-blue">资产化沉</span>淀与结构化反馈<div class="chap-mod"><span class="slash">//</span> 解决方案 05</div></h2>
+        <p class="sec-lead">一次任务的终点，应该是一个可复用的起点：过程沉淀为资产，不满沉淀为需求。消耗一次，长期受益。</p></div>
         <div class="chap-body">
-        <div class="sol-chip">对应策略 · 资产化沉淀与结构化反馈</div><figure class="case-fig">
-          <img src="../assets/product/answer-work/04-task.webp" alt="任务完成后沉淀为个人技能" loading="lazy" decoding="async" width="1800" height="1125" data-zoom>
-          <figcaption>沉淀：任务结算与保存为技能</figcaption>
-        </figure><figure class="case-fig">
-          <img src="../assets/product/answer-work/06-feedback.webp" alt="点踩弹窗两级标签" loading="lazy" decoding="async" width="1800" height="1125" data-zoom>
-          <figcaption>反馈：点踩后追问类型与模块</figcaption>
-        </figure><div class="plan-index"><div class="pi-row"><span class="pi-n">01</span><b>资产化（个人技能）</b><span>结算页「保存为快捷指令」，输入框沉淀成「生成周报_v1」卡片</span><i>能力复用</i></div><div class="pi-row"><span class="pi-n">02</span><b>两级反馈标签</b><span>点踩后强制选「问题类型 + 所属模块」，把情绪变成可定位的问题</span><i>可分发</i></div></div><div class="sol-guard">
-          <div><b>兜底</b><p>保留「仅点踩」轻量通道，无标签也进待定池，避免用户流失。</p></div>
-          <div><b>连锁</b><p>缺结构化反馈，数据无法自动分派到负责人，同类 Badcase 会反复出现。</p></div>
-        </div>
+        <figure class="sol-board">
+          <img src="../assets/product/answer-work/solution-05-v5.svg" alt="方案 05：能力沉淀与两级反馈" width="1580" height="4020" loading="lazy" decoding="async">
+        </figure>
         </div>
       </div>
     </section>
 
     <section class="chap" id="exec-eval">
       <div class="container">
-        <div class="chap-mod">// 评测与迭代</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="EVALUATION"><span class="t-blue">评测</span>与迭代</h2>
-        <p class="sec-lead">功能测试由 QA 主责，算法指标由算法团队主责；我负责体验判定标准、用例编写与回归验收。</p>
-        </div>
+<h2 class="sec-title" data-en="EVALUATION"><span class="t-blue">评测</span>与迭代<div class="chap-mod"><span class="slash">//</span> 评测与迭代</div></h2>
+        <p class="sec-lead">功能测试由 QA 主责，算法指标由算法团队主责；我负责体验判定标准、用例编写与回归验收。</p></div>
         <div class="chap-body">
-        <h3 class="ev-sub">01 · 评测规则</h3>
-        <p class="ev-note">判定标准由我定义，功能测试交 QA、算法指标交算法团队；每条规则都对应一个真实失败模式，而不是通用清单。</p>
-<table class="rt">
-          <thead><tr><th>评测项</th><th>怎么测</th><th>判定标准</th></tr></thead>
-          <tbody>
-            <tr><td>首次上手</td><td>5 名没用过的新用户，只给任务、不给说明</td><td>30 秒内发出第一个任务，全程不问「点哪」</td></tr>
-            <tr><td>失败可恢复</td><td>构造超时、无权限、无结果三类失败</td><td>80% 用户能说出「为什么失败 + 下一步」</td></tr>
-            <tr><td>长任务可见</td><td>跑一个 30 秒以上的自动化任务</td><td>用户能说出进行到哪一步，并知道随时可中止</td></tr>
-            <tr><td>权限可理解</td><td>用无权限账号发起请求</td><td>用户知道缺什么权限、该找谁开</td></tr>
-            <tr><td>满意度</td><td>试点结束发 CSAT / SEQ</td><td>CSAT ≥ 4.0、SEQ ≥ 5.5</td></tr>
-          </tbody>
-        </table>
-        
-        
-        
-        <h3 class="ev-sub ev-sub--mt">02 · 产品迭代</h3>
-        <p class="ev-note">试点 6 周，收到 85 条反馈（点踩 27 / 表单 11 / 访谈 14 / 群聊 33）与 22 个 BUG；按失败模式归并成三类问题，分三轮改。</p>
-        <table class="rt">
-          <thead><tr><th>轮次</th><th>问题</th><th>动作</th><th>结果</th></tr></thead>
-          <tbody>
-            <tr><td>01 · 第 1–2 周</td><td>空态不知道问什么，首次上手要 2 分钟</td><td>空态给 3 个真实任务示例；默认把今天的会议挂进上下文</td><td>30 秒内发出首个任务 62% → 88%</td></tr>
-            <tr><td>02 · 第 3–4 周</td><td>无权限文档打断流程，用户以为「AI 不行」</td><td>就地授权 / 跳过；失败页写清缺什么权限、找谁开</td><td>失败恢复率 55% → 80%</td></tr>
-            <tr><td>03 · 第 5–6 周</td><td>长任务像黑箱，用户不敢离开页面</td><td>玻璃盒：步骤与耗时外显、可暂停；结束提示保存为技能</td><td>长任务完成率 +14pt、CSAT 4.0 → 4.2</td></tr>
-          </tbody>
-        </table>
-        <p class="ev-out">三轮之后：5 个试点团队、近 1000 人；85 条反馈中 61 条进入排期，22 个 BUG 全部修复；同一批评测用例在每次发版前回归。</p>
-
+        <figure class="case-fig illu-fig eval-fig">
+          <img src="../assets/product/answer-work/eval-illustration-v2.svg" alt="评测与迭代：体验判定标准、用例与回归验收" width="1637" height="792" loading="lazy" decoding="async">
+        </figure>
         </div>
       </div>
     </section>
@@ -420,23 +343,13 @@
 
     <section class="chap" id="s21">
       <div class="container">
-        <div class="chap-mod">// 项目成果</div>
         <div class="chap-head">
-<h2 class="sec-title" data-en="OUTCOMES"><span class="t-blue">项目</span>成果</h2>
-        <p class="sec-lead">能对上的数字写在这里；未回填的标「待补」，不拿过程当结果。</p>
-        </div>
+<h2 class="sec-title" data-en="OUTCOMES"><span class="t-blue">项目</span>成果<div class="chap-mod"><span class="slash">//</span> 项目成果</div></h2>
+        <p class="sec-lead">Answer 2.0 成功将企业级 AI 从「单点问答工具」跃升为「办公 Agent 工作入口」。通过重构入口架构与信任机制，在保障安全合规的前提下，实现了复杂任务的端到端闭环，并沉淀出一套可复用的 AI 体验设计资产。</p></div>
         <div class="chap-body">
-<div class="plan-index"><div class="pi-row"><span class="pi-n">01</span><b>会议洞察</b><span>纪要产出从 2 小时降到 5 分钟</span><i>5 段流程</i></div><div class="pi-row"><span class="pi-n">02</span><b>个人待办</b><span>四类来源自动汇聚，按日推送</span><i>4 段流程</i></div><div class="pi-row"><span class="pi-n">03</span><b>知识问答与方案生成</b><span>入口 3→1，方案带引用可溯源</span><i>6 段流程</i></div><div class="pi-row"><span class="pi-n">04</span><b>技能库</b><span>个人用法沉淀为可安装、可更新的技能</span><i>5 段流程</i></div><div class="pi-row"><span class="pi-n">05</span><b>自动化任务</b><span>定时执行，过程可见，失败可恢复</span><i>4 段流程</i></div></div>
-        <div class="res-para">
-          <h3 class="ev-sub ev-sub--mt">设计范式</h3>
-          <p class="ev-note">五个场景跑下来，能沉淀成规则的部分只有三句话——它们决定新场景怎么设计，而不是每次重新讨论。</p>
-          <div class="plan-index">
-          <div class="pi-row"><span class="pi-n">01</span><b>入口不替用户做承诺</b><span>能做与不能做写在入口上；做不到的事，界面上不出现</span><i>原则</i></div>
-          <div class="pi-row"><span class="pi-n">02</span><b>状态诚实</b><span>加载、等待、失败、需确认各有明确表达，不用「正在生成」盖住所有过程</span><i>原则</i></div>
-          <div class="pi-row"><span class="pi-n">03</span><b>失败必须有下一步</b><span>重试、重规划、转人工、撤回，四选一，不留死路</span><i>原则</i></div>
-        </div>
-        <p class="case-body">规则落成资产：<b>45 个组件</b>（含引用角注、任务进度、授权卡片、反馈标签）、<b>六态状态表</b>（默认 / 加载 / 空 / 失败 / 需确认 / 阻断）、<b>9 场景 × 12 术语</b>的一致性矩阵。</p>
-        </div>
+        <figure class="case-fig illu-fig">
+          <img src="../assets/product/answer-work/outcomes-v3.svg" alt="项目成果：业务价值、体验价值与团队价值三张成果卡" width="1804" height="770" loading="lazy" decoding="async">
+        </figure>
         </div>
       </div>
     </section>
@@ -461,6 +374,6 @@
   </div>
 
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main-v9.js"></script>
 </body>
 </html>

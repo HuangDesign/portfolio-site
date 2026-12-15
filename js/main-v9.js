@@ -89,14 +89,15 @@
       }
     };
 
-    var ticking = false;
-    var onScroll = function () {
-      if (ticking) return;
-      ticking = true;
-      window.requestAnimationFrame(function () {
-        updateSpy();
-        ticking = false;
+    // 点击导航项时立刻切换选中态，与页面定位同步
+    spyLinks.forEach(function (a) {
+      a.addEventListener("click", function () {
+        spyLinks.forEach(function (x) { x.classList.toggle("is-active", x === a); });
       });
+    });
+
+    var onScroll = function () {
+      updateSpy();
     };
     (scroller || window).addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
@@ -135,4 +136,96 @@
       if (e.key === "Escape" && lb.classList.contains("is-open")) closeLb();
     });
   }
+// 5. 定位导航：选中项宽度统一为最宽项
+  (function () {
+    var navs = [].slice.call(document.querySelectorAll("[data-case-nav]"));
+    if (!navs.length) return;
+    var fit = function () {
+      navs.forEach(function (nav) {
+        var inner = nav.querySelector(".case-nav__inner, .toc__inner") || nav;
+        var links = [].slice.call(nav.querySelectorAll("a"));
+        if (!links.length) return;
+        inner.style.removeProperty("--pill-w");
+        var max = 0;
+        links.forEach(function (a) {
+          a.style.minWidth = "0";
+          var w = a.getBoundingClientRect().width;
+          if (w > max) max = w;
+        });
+        links.forEach(function (a) { a.style.minWidth = ""; });
+        inner.style.setProperty("--pill-w", Math.ceil(max) + "px");
+      });
+    };
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    window.addEventListener("load", fit);
+    window.addEventListener("resize", fit);
+  })();
+// 6. 定位导航胶囊：水银动效（gooey）
+  (function () {
+    var nav = document.querySelector("[data-case-nav]");
+    if (!nav) return;
+    var inner = nav.querySelector(".case-nav__inner, .toc__inner");
+    if (!inner) return;
+    var links = [].slice.call(nav.querySelectorAll("a[data-spy]"));
+    if (!links.length) return;
+
+    if (!document.getElementById("nav-goo")) {
+      var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("width", "0");
+      svg.setAttribute("height", "0");
+      svg.setAttribute("aria-hidden", "true");
+      svg.style.position = "absolute";
+      svg.innerHTML = '<defs><filter id="nav-goo" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -7" result="g"/></filter></defs>';
+      document.body.appendChild(svg);
+    }
+
+    inner.classList.add("nav-goo-ready");
+    var layer = document.createElement("div");
+    layer.className = "nav-goo";
+    layer.setAttribute("aria-hidden", "true");
+    var lag = document.createElement("span");
+    lag.className = "nav-goo__blob nav-goo__blob--lag";
+    var lead = document.createElement("span");
+    lead.className = "nav-goo__blob nav-goo__blob--lead";
+    layer.appendChild(lag);
+    layer.appendChild(lead);
+    inner.insertBefore(layer, inner.firstChild);
+
+    var placed = false;
+    var timer = null;
+    var place = function (immediate) {
+      var active = nav.querySelector("a[data-spy].is-active");
+      if (!active) return;
+      var r = { left: active.offsetLeft, top: active.offsetTop, width: active.offsetWidth, height: active.offsetHeight };
+      [lead, lag].forEach(function (el, i) {
+        if (immediate) el.style.transition = "none";
+        el.style.width = r.width + "px";
+        el.style.height = r.height + "px";
+        el.style.transform = "translate(" + r.left + "px," + r.top + "px)";
+        if (immediate) { void el.offsetWidth; el.style.transition = ""; }
+      });
+      placed = true;
+    };
+    var schedule = function () {
+      if (timer) return;
+      timer = window.requestAnimationFrame(function () {
+        timer = null;
+        place(false);
+      });
+    };
+
+    place(true);
+    var mo = new MutationObserver(schedule);
+    links.forEach(function (a) {
+      mo.observe(a, { attributes: true, attributeFilter: ["class"] });
+    });
+    window.addEventListener("resize", function () { place(true); });
+    window.addEventListener("load", function () { place(true); });
+    document.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a[data-spy]") : null;
+      if (!a || !nav.contains(a)) return;
+      window.setTimeout(function () { place(false); }, 0);
+    }, true);
+    window.setTimeout(function () { if (!placed) place(true); }, 300);
+  })();
 })();
