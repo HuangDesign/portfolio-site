@@ -313,3 +313,6 @@
 @media (max-width: 760px) {
   .edu-row { grid-template-columns: 40px minmax(0, 1fr) 88px; }
 }
+
+/* 个人优势：强调字段用主题蓝 + 加粗 */
+.strength p b { color: #2f4bff; font-weight: 600; }
