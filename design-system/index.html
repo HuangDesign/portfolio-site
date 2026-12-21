@@ -7,6 +7,7 @@
   <title>Agent 设计规范 · 黄红艺作品集</title>
   <meta name="description" content="Agent 设计规范 —— Answer 产品：颜色、字体、间距、图形、页面框架与组件。">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/mobile.css">
   <style>
     html, body { height: 100%; }
     body.spec-page {
@@ -33,7 +34,8 @@
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="../index.html"><img src="../assets/img/logo.svg" alt="logo">黄红艺 · 作品集</a>
-      <nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">菜单</button>
+      <nav id="site-nav">
         <ul class="nav-links">
           <li><a href="../index.html">首页</a></li>
           <li><a href="../project-answer-work/index.html">Answer 2.0 AI办公</a></li>
@@ -77,5 +79,6 @@
   })();
   </script>
 
+  <script src="../js/nav-toggle.js"></script>
 </body>
 </html>

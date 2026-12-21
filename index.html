@@ -5,18 +5,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>黄红艺 · 体验设计师 · 作品集</title>
-  <meta name="description" content="黄红艺 — 体验设计师 /AI产品Builder。交互设计、设计系统、视觉规范与企业级产品设计作品集。">
+  <meta name="description" content="黄红艺 — 体验设计师 / AI产品Builder。交互设计、设计系统、视觉规范与企业级产品设计作品集。">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/mobile.css">
 </head>
 <body>
 
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="logo">黄红艺 · 作品集</a>
-      <nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">菜单</button>
+      <nav id="site-nav">
                 <ul class="nav-links">
-          <li><a href="index.html">首页</a></li>
+          <li><a class="active" href="index.html">首页</a></li>
           <li><a href="project-answer-work/index.html">Answer 2.0 AI办公</a></li>
           <li><a href="design-system/index.html">Agent 设计规范</a></li>
           <li><a href="project-answer/index.html">解决方案AI助手</a></li>
@@ -36,7 +38,7 @@
         <img class="hero-avatar" src="assets/img/avatar.png" alt="黄红艺" width="48" height="48">
         <span class="crumb">PORTFOLIO 2026 · 上海</span>
       </div>
-      <h1><span class="h1-pre">体验设计师 /AI产品Builder</span><em>黄红艺</em></h1>
+      <h1><span class="h1-pre">体验设计师 / AI产品Builder</span><span class="h1-name"><em>黄红艺</em><span class="name-tag">-设计学硕士</span></span></h1>
       <p class="lead">多年企业级产品 UX/UI 经验，具备交互到视觉的全链路落地能力，并沉淀过组件库、Design Token 与多端适配规范。主导过 AI Agent、IoT 与数据产品，擅长把高不确定的 Agent 流程拆解为清晰的意图澄清、任务状态反馈与异常兜底，用原型与体验度量推动上线闭环。</p>
       <div class="meta">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>上海</span>
@@ -243,7 +245,7 @@
 </div>
   </section>
 
-  <section class="section container">
+  <section class="section container home-education">
     <div class="section-head">
       <span class="eyebrow">Education</span>
       <h2 class="section-title">教育经历</h2>
@@ -298,5 +300,6 @@
   </div>
 
   <script src="js/main-v9.js"></script>
+  <script src="js/nav-toggle.js"></script>
 </body>
 </html>

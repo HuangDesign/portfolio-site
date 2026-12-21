@@ -11,6 +11,7 @@
   <meta property="og:type" content="article">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/case-v2.css">
+  <link rel="stylesheet" href="../css/mobile.css">
   <!-- 场景梳理内联样式：避免 case.css 缓存导致卡片失去样式 -->
   <style>
   body.case-page .sc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:0;}
@@ -45,10 +46,11 @@
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="../index.html"><img src="../assets/img/logo.svg" alt="logo">黄红艺 · 作品集</a>
-      <nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">菜单</button>
+      <nav id="site-nav">
                 <ul class="nav-links">
           <li><a href="../index.html">首页</a></li>
-          <li><a href="index.html">Answer 2.0 AI办公</a></li>
+          <li><a class="active" href="index.html">Answer 2.0 AI办公</a></li>
           <li><a href="../design-system/index.html">Agent 设计规范</a></li>
           <li><a href="../project-answer/index.html">解决方案AI助手</a></li>
           <li><a href="../project-talent/index.html">华为实训云平台</a></li>
@@ -268,7 +270,7 @@
         <p class="sec-lead">Agent 办公需要一块能同时容纳多条任务线的「桌面」。传统 Chat 只有一条对话流，多任务只能排队；我们用解耦的布局，让每条任务都有独立的运转空间。</p></div>
         <div class="chap-body">
         <figure class="sol-board">
-          <img src="../assets/product/answer-work/solution-01-v5.svg" alt="沉浸式分屏协作空间：三栏解耦、焦点引导与多线并行" width="1580" height="7638" loading="lazy" decoding="async">
+          <img src="../assets/product/answer-work/solution-01-v8.svg" alt="沉浸式分屏协作空间：三栏解耦、焦点引导与多线并行" width="1792" height="9283" loading="lazy" decoding="async">
         </figure>
         </div>
       </div>
@@ -375,5 +377,6 @@
 
 
   <script src="../js/main-v9.js"></script>
+  <script src="../js/nav-toggle.js"></script>
 </body>
 </html>

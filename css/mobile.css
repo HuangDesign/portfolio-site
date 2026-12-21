@@ -1,0 +1,127 @@
+/* =========================================================
+   手机端适配
+   1. 顶部项目切换导航折叠为菜单，不换行
+   2. 页面定位导航：单行横向滑动，首项不被裁切
+   3. 亮点卡片：小屏单列，文字不被裁切
+   ========================================================= */
+
+/* 顶部导航：折叠按钮（桌面隐藏） */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border: 1px solid var(--hair-strong);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: .02em;
+  cursor: pointer;
+}
+.nav-toggle::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform .2s var(--ease);
+}
+.site-header .nav.nav-open .nav-toggle::after {
+  margin-top: 3px;
+  transform: rotate(-135deg);
+}
+
+@media (max-width: 900px) {
+  .site-header .container.nav {
+    position: relative;
+    flex-wrap: nowrap;
+    height: 56px;
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .site-header .nav .brand { font-size: 13px; min-width: 0; }
+  .site-header .nav .brand img { flex: 0 0 auto; }
+  .site-header .nav-toggle { display: inline-flex; margin-left: auto; }
+
+  .site-header .container.nav > nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 70;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+    padding: 4px 16px 10px;
+    background: #fff;
+    border-top: 1px solid var(--hair);
+    border-bottom: 1px solid var(--hair);
+    box-shadow: 0 24px 40px -30px rgba(15, 23, 42, .35);
+  }
+  .site-header .nav.nav-open > nav { display: block; }
+
+  .site-header .nav-links {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0;
+    height: auto;
+    justify-content: flex-start;
+  }
+  .site-header .nav-links li { border-top: 1px solid var(--hair); }
+  .site-header .nav-links li:first-child { border-top: 0; }
+  .site-header .nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    padding: 13px 0;
+    font-size: 14px;
+  }
+  .site-header .nav-links a.active { color: var(--ink); font-weight: 600; }
+  .site-header .nav-links a.active::after { display: none; }
+}
+
+/* 页面定位导航：移动端单行横向滚动，不再居中裁切首项 */
+@media (max-width: 900px) {
+  body.case-page .case-nav .case-nav__inner,
+  body.project-case .toc .toc__inner {
+    justify-content: flex-start;
+    width: 100%;
+    max-width: calc(100vw - 24px);
+    margin-left: auto;
+    margin-right: auto;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  body.case-page .case-nav a,
+  body.project-case .toc a { flex: 0 0 auto; }
+}
+
+/* 移动端关闭水银滤镜，避免横向滚动时胶囊错位；选中态用白底蓝字 */
+@media (max-width: 900px) {
+  body.case-page .case-nav .nav-goo,
+  body.project-case .toc .nav-goo { display: none; }
+  body.case-page .case-nav a.is-active,
+  body.project-case .toc a.is-active {
+    background: #fff !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, .08) !important;
+  }
+}
+
+/* 亮点卡片：小屏改单列，文案可以换行，不被裁切 */
+@media (max-width: 600px) {
+  body.case-page .project-hero .hero-highlights,
+  body.project-case .hero-highlights { grid-template-columns: minmax(0, 1fr); }
+  body.case-page .project-hero .hl-txt,
+  body.case-page .project-hero .hl-txt > span,
+  body.project-case .hl-txt,
+  body.project-case .hl-txt > span { white-space: normal; }
+}
