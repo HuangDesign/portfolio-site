@@ -1005,4 +1005,5 @@ body.alarm-case .module figure img {
 body.alarm-case .module figcaption { display: none; }
 
 /* 设计影响力：设计赋能章节不显示章节分隔线，只保留页面级导航的横贯分隔线 */
-body.project-case .about-module#m1 > .chap:first-of-type { border-top: 0; }
+body.project-case .about-module:first-of-type > .chap:first-of-type { border-top: 0; }
+
